@@ -41,7 +41,7 @@
     "@radix-ui/react-toggle-group": "^1.1.10",
     "@radix-ui/react-tooltip": "^1.2.7",
     "@tanstack/react-query": "^5.83.0",
-    "apache-arrow": "^21.0.0",
+
     "avsc": "^5.7.9",
     "bson": "^6.10.4",
     "cbor": "^10.0.10",
@@ -55,7 +55,7 @@
     "input-otp": "^1.4.2",
     "js-yaml": "^4.1.0",
     "lucide-react": "^0.462.0",
-    "msgpack": "^1.0.3",
+    "@msgpack/msgpack": "^3.0.0",
     "next-themes": "^0.3.0",
     "protobufjs": "^7.5.4",
     "react": "^18.3.1",
@@ -69,7 +69,7 @@
     "tailwind-merge": "^2.6.0",
     "tailwindcss-animate": "^1.0.7",
     "toml": "^3.0.0",
-    "ubjson": "^0.0.8",
+
     "vaul": "^0.9.9",
     "xml2js": "^0.6.2",
     "zod": "^3.25.76"
